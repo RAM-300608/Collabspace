@@ -65,8 +65,7 @@ app.post('/api/execute', async (req, res) => {
 
   try {
     const submit = await fetch(
-      `${base.replace(/\/$/, '')}/submissions?base64_encoded=false&wait=false`,
-      {
+`   ${base.replace(/\/$/, '')}/submissions/?base64_encoded=false&wait=false`,      {
         method: 'POST',
         headers,
         body: JSON.stringify({ source_code, language_id, stdin })
